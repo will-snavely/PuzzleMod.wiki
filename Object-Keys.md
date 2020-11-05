@@ -157,3 +157,162 @@
 |Well-Laid Plans|"Well Laid Plans"|
 |Wraith Form|"Wraith Form v2"|
 
+## Defect Cards
+| Card | Key |
+| ---- | --- |
+|Aggregate|"Aggregate"|
+|All for One|"All For One"|
+|Amplify|"Amplify"|
+|Auto-Shields|"Auto Shields"|
+|Ball Lightning|"Ball Lightning"|
+|Barrage|"Barrage"|
+|Beam Cell|"Beam Cell"|
+|Biased Cognition|"Biased Cognition"|
+|Blizzard|"Blizzard"|
+|Boot Sequence|"BootSequence"|
+|Buffer|"Buffer"|
+|Bullseye|"Lockon"|
+|Capacitor|"Capacitor"|
+|Chaos|"Chaos"|
+|Charge Battery|"Conserve Battery"|
+|Chill|"Chill"|
+|Claw|"Gash"|
+|Cold Snap|"Cold Snap"|
+|Compile Driver|"Compile Driver"|
+|Consume|"Consume"|
+|Coolheaded|"Coolheaded"|
+|Core Surge|"Core Surge"|
+|Creative AI|"Creative AI"|
+|Darkness|"Darkness"|
+|Defend|"Defend_B"|
+|Defragment|"Defragment"|
+|Doom and Gloom|"Doom and Gloom"|
+|Double Energy|"Double Energy"|
+|Dualcast|"Dualcast"|
+|Echo Form|"Echo Form"|
+|Electrodynamics|"Electrodynamics"|
+|Equilibrium|"Undo"|
+|Fission|"Fission"|
+|Force Field|"Force Field"|
+|FTL|"FTL"|
+|Fusion|"Fusion"|
+|Genetic Algorithm|"Genetic Algorithm"|
+|Glacier|"Glacier"|
+|Go for the Eyes|"Go for the Eyes"|
+|Heatsinks|"Heatsinks"|
+|Hello World|"Hello World"|
+|Hologram|"Hologram"|
+|Hyperbeam|"Hyperbeam"|
+|Leap|"Leap"|
+|Loop|"Loop"|
+|Machine Learning|"Machine Learning"|
+|Melter|"Melter"|
+|Meteor Strike|"Meteor Strike"|
+|Multi-Cast|"Multi-Cast"|
+|Overclock|"Steam Power"|
+|Rainbow|"Rainbow"|
+|Reboot|"Reboot"|
+|Rebound|"Rebound"|
+|Recursion|"Redo"|
+|Recycle|"Recycle"|
+|Reinforced Body|"Reinforced Body"|
+|Reprogram|"Reprogram"|
+|Rip and Tear|"Rip and Tear"|
+|Scrape|"Scrape"|
+|Seek|"Seek"|
+|Self Repair|"Self Repair"|
+|Skim|"Skim"|
+|Stack|"Stack"|
+|Static Discharge|"Static Discharge"|
+|Steam Barrier|"Steam"|
+|Storm|"Storm"|
+|Streamline|"Streamline"|
+|Strike|"Strike_B"|
+|Sunder|"Sunder"|
+|Sweeping Beam|"Sweeping Beam"|
+|Tempest|"Tempest"|
+|Thunder Strike|"Thunder Strike"|
+|TURBO|"Turbo"|
+|White Noise|"White Noise"|
+|Zap|"Zap"|
+
+## Watcher Cards
+| Card | Key |
+| ---- | --- |
+|Alpha|"Alpha"|
+|Battle Hymn|"BattleHymn"|
+|Blasphemy|"Blasphemy"|
+|Bowling Bash|"BowlingBash"|
+|Brilliance|"Brilliance"|
+|Carve Reality|"CarveReality"|
+|Collect|"Collect"|
+|Conclude|"Conclude"|
+|Conjure Blade|"ConjureBlade"|
+|Consecrate|"Consecrate"|
+|Crescendo|"Crescendo"|
+|Crush Joints|"CrushJoints"|
+|Cut Through Fate|"CutThroughFate"|
+|Deceive Reality|"DeceiveReality"|
+|Defend|"Defend_P"|
+|Deus Ex Machina|"DeusExMachina"|
+|Deva Form|"DevaForm"|
+|Devotion|"Devotion"|
+|Empty Body|"EmptyBody"|
+|Empty Fist|"EmptyFist"|
+|Empty Mind|"EmptyMind"|
+|Eruption|"Eruption"|
+|Establishment|"Establishment"|
+|Evaluate|"Evaluate"|
+|Fasting|"Fasting2"|
+|Fear No Evil|"FearNoEvil"|
+|Flurry of Blows|"FlurryOfBlows"|
+|Flying Sleeves|"FlyingSleeves"|
+|Follow-Up|"FollowUp"|
+|Foreign Influence|"ForeignInfluence"|
+|Foresight|"Wireheading"|
+|Halt|"Halt"|
+|Indignation|"Indignation"|
+|Inner Peace|"InnerPeace"|
+|Judgment|"Judgement"|
+|Just Lucky|"JustLucky"|
+|Lesson Learned|"LessonLearned"|
+|Like Water|"LikeWater"|
+|Master Reality|"MasterReality"|
+|Meditate|"Meditate"|
+|Mental Fortress|"MentalFortress"|
+|Nirvana|"Nirvana"|
+|Omniscience|"Omniscience"|
+|Perseverance|"Perseverance"|
+|Pray|"Pray"|
+|Pressure Points|"PathToVictory"|
+|Prostrate|"Prostrate"|
+|Protect|"Protect"|
+|Ragnarok|"Ragnarok"|
+|Reach Heaven|"ReachHeaven"|
+|Rushdown|"Adaptation"|
+|Sanctity|"Sanctity"|
+|Sands of Time|"SandsOfTime"|
+|Sash Whip|"SashWhip"|
+|Scrawl|"Scrawl"|
+|Signature Move|"SignatureMove"|
+|Simmering Fury|"Vengeance"|
+|Spirit Shield|"SpiritShield"|
+|Strike|"Strike_P"|
+|Study|"Study"|
+|Swivel|"Swivel"|
+|Talk to the Hand|"TalkToTheHand"|
+|Tantrum|"Tantrum"|
+|Third Eye|"ThirdEye"|
+|Tranquility|"ClearTheMind"|
+|Vault|"Vault"|
+|Vigilance|"Vigilance"|
+|Wallop|"Wallop"|
+|Wave of the Hand|"WaveOfTheHand"|
+|Weave|"Weave"|
+|Wheel Kick|"WheelKick"|
+|Windmill Strike|"WindmillStrike"|
+|Wish|"Wish"|
+|Worship|"Worship"|
+|Wreath of Flame|"WreathOfFlame"|
+
+
