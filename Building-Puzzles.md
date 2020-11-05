@@ -1,8 +1,10 @@
-This mod supports user-defined "puzzle packs." Packs are defined in JSON-formatted files, aka "puzzle files." You can construct your own puzzle pack by making one of these JSON files. The mod loads puzzle files at run time, and builds a custom act based on its contents. There are some limitations to keep in mind:
+This mod supports user-defined "puzzle packs." Packs are defined in JSON-formatted files, aka "puzzle files." You can construct your own puzzle pack by making one of these JSON files. The mod loads puzzle files at run time, and builds a custom act based on its contents. A given pack consists of some number of "puzzle rooms", followed by a "puzzle boss." These concepts translate into a Slay the Spire act rather directly: puzzle rooms replace monster/event/treasure rooms, and the puzzle boss replaces the act boss.
+
+![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/actexample.png)
+
+There are some limitations to keep in mind:
 - The mod currently only supports single act puzzle packs.
 - No path branching is currently supported; the dungeon map will consist of all the puzzles in your pack connected in a straight-line path.
-
-A given pack consists of some number of "puzzle rooms", followed by a "puzzle boss." These concepts translate into a Slay the Spire act rather directly: puzzle rooms replace monster/event/treasure rooms, and the puzzle boss replaces the act boss.
 
 ## The Puzzle File Format
 
