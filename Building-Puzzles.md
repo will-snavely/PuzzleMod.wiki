@@ -156,7 +156,7 @@ Regarding monster actions: the mod currently simplifies this problem greatly. Ev
 monster will deal a fixed amount of damage. This is configured by setting the "damage" key,
 shown below. The mod might support more complex monster move-sets in the future.
 
-### Using a Monster Template
+#### Using a Monster Template
 Monster templates can be used to simplify the specification of a monster.
 To use a template, set the "template" key for a monster object.
 See [the Monster Templates page](https://github.com/will-snavely/PuzzleMod/wiki/Monster-Templates)
@@ -171,7 +171,7 @@ Example: create a cultist monster with 20 HP that deals 20 damage a turn.
   "damage": 20,
 }
 ```
-### Without a Template
+#### Without a Template
 
 If you don't wish you use a template, you can exclude that field and set
 additional details on the monster. You will need to set: hitbox details
@@ -200,7 +200,7 @@ around.
 }
 ```
 
-### Manual Monster Layout
+#### Manual Monster Layout
 By default, monsters are laid out in a line along the floor of the
 dungeon, with some spacing between them. You have the option 
 of manually laying out the monsters in your puzzle room, if you
