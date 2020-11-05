@@ -1,3 +1,4 @@
+# Table Of Contents 
 - [The Puzzle File Format](#the-puzzle-file-format)
   * [Top Level Organization](#top-level-organization)
   * [Puzzle Objects](#puzzle-objects)
