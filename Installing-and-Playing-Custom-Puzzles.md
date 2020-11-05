@@ -5,6 +5,11 @@ To load a custom puzzle file, open Slay the Spire, go to "Mods" > "PuzzleMod" > 
 from the puzzle folder. Puzzle files from the local folder are labeled with the string "(Custom)", and 
 puzzles packaged with the mod are labeled with "(Builtin)".
 
+After selecting a puzzle, simply start a standard game, and select the puzzler character.
+
+## Opening Mod Settings
 ![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/titlemods.png)
+## Opening Puzzle Mod Config
 ![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/modconfig.png)
+## Choosing a Custom Puzzle File
 ![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/selectpuzzle.png)
