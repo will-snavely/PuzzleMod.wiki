@@ -128,16 +128,15 @@ Relics are specified with a JSON entity as follows. See [the Relic Keys page](ht
 for a listing of relic keys.
  ```
 {
-  # The relic unique key; needs to be looked up in the game sources.
   "key": "Relic Key",
 }
 ```
 
 ### Potion Objects
-Potion are specified with a json object as follows.
+Potion are specified with a JSON entity as follows. See [the Potion Keys page](https://github.com/will-snavely/PuzzleMod/wiki/Potion-Keys)
+for a listing of potion keys.
 ```
 {
-  # The unique potion key; needs to be looked up in the game sources.
   "key": "Potion Key",
 }
 ```
