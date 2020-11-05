@@ -1,3 +1,14 @@
+- [The Puzzle File Format](#the-puzzle-file-format)
+  * [Top Level Organization](#top-level-organization)
+  * [Puzzle Objects](#puzzle-objects)
+  * [Card Objects](#card-objects)
+  * [Relic Objects](#relic-objects)
+  * [Potion Objects](#potion-objects)
+  * [Monster Objects](#monster-objects)
+    + [Using a Monster Template](#using-a-monster-template)
+    + [Without a Template](#without-a-template)
+    + [Manual Monster Layout](#manual-monster-layout)
+
 This mod supports user-defined "puzzle packs." Packs are defined in JSON-formatted files, aka "puzzle files." You can construct your own puzzle pack by making one of these JSON files. The mod loads puzzle files at run time, and builds a custom act based on its contents. A given pack consists of some number of "puzzle rooms", followed by a "puzzle boss." These concepts translate into a Slay the Spire act rather directly: puzzle rooms replace monster/event/treasure rooms, and the puzzle boss replaces the act boss.
 
 ![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/actexample.png)
