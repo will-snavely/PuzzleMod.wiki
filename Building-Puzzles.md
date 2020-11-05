@@ -100,7 +100,9 @@ Each puzzle object is specified in a JSON structure as follows:
   "orbs": [
     <orb object 1>,
     ...
-  ]
+  ],
+
+  "startingStance": "Wrath" | "Calm" | "Divinity"
    
   -- A description of the monsters in the room
   "monsterGroup": {
