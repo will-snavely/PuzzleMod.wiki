@@ -106,6 +106,7 @@ Each puzzle object is specified in a JSON structure as follows:
    
   -- A description of the monsters in the room
   "monsterGroup": {
+     "layout": <layout settings>,
      "monsters": [
          <monster object 1>,
          ...
@@ -138,5 +139,104 @@ for a listing of potion keys.
 ```
 {
   "key": "Potion Key",
+}
+```
+
+### Monster Objects
+Monsters are one of the trickier aspects of defining a puzzle. For each monster,
+you need to define: what it looks like (sprite + animation), its action (e.g. attacking
+for 20 damage), and it's location on the screen. This mod tries to simplify this process
+as much as possible by providing: 
+- Monster templates, that allow you to base your puzzle monsters on existing Spire enemies.
+- A simple default layout engine, that automatically places monsters in the scene.
+
+Both of these behaviors can be overridden, but doing so increases your configuration burden.
+
+Regarding monster actions: the mod currently simplifies this problem greatly. Every turn, a
+monster will deal a fixed amount of damage. This is configured by setting the "damage" key,
+shown below. The mod might support more complex monster move-sets in the future.
+
+### Using a Monster Template
+Monster templates can be used to simplify the specification of a monster.
+To use a template, set the "template" key for a monster object.
+See [the Monster Templates page](https://github.com/will-snavely/PuzzleMod/wiki/Monster-Templates)
+for an up-to-date list of supported templates.
+
+Example: create a cultist monster with 20 HP that deals 20 damage a turn.
+```
+{
+  "name": "My monster",
+  "template": "Cultist",
+  "maxHp": 20,
+  "damage": 20,
+}
+```
+### Without a Template
+
+If you don't wish you use a template, you can exclude that field and set
+additional details on the monster. You will need to set: hitbox details
+(x and y offset, width and height), dialog box details (x and y offsets)
+and animation details (currently only Spine animations are supported;
+thus you need to provide an atlas file, skeleton.json file, and animation
+name). Setting the animation keys correctly will require knowing the location of
+native game resources, which may require unzipping the game jar and poking 
+around.
+
+```
+{
+  "name": "My monster",
+  "maxHp": 20,
+  "damage": 20,
+
+  "hb_x": -8.0,
+  "hb_y": 10.0,
+  "hb_w": 230.0,
+  "hb_h": 240.0,
+  "dialogX": -50.0,
+  "dialogY": 50.0,
+  "atlasUrl": "images/monsters/theBottom/cultist/skeleton.atlas",
+  "skeletonUrl": "images/monsters/theBottom/cultist/skeleton.json",
+  "animation": "waving",
+}
+```
+
+### Manual Monster Layout
+By default, monsters are laid out in a line along the floor of the
+dungeon, with some spacing between them. You have the option 
+of manually laying out the monsters in your puzzle room, if you
+choose. This is done by adding some configuration to the `"layout"`
+key under `"monsterGroup"`, and then setting the `"offsetX"` and
+`"offsetY"` fields for each monster. These offsets are relative
+to a point on the floor of the dungeon, about halfway between
+the player and the right wall.
+
+![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/relativepoint.png)
+
+Here is what the JSON looks like to produce the layout in that 
+screenshot:
+
+```
+"monsterGroup": {
+  "layout": {
+    "type": "manual"
+  },
+  "monsters": [
+      {
+        "name": "My monster",
+        "template": "Cultist",
+        "maxHp": 20,
+        "damage": 20,
+        "offsetX": -300,
+        "offsetY": 0
+      },
+      {
+        "name": "My monster",
+        "template": "Cultist",
+        "maxHp": 20,
+        "damage": 20,
+        "offsetX": 300,
+        "offsetY": 0
+      }
+   ]
 }
 ```
