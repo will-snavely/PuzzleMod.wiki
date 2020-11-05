@@ -113,3 +113,13 @@ Each puzzle object is specified in a JSON structure as follows:
   }
 }
 ```
+### Card Objects
+Cards are specified with a JSON entity as follows. See [the Card Keys page](https://github.com/will-snavely/PuzzleMod/wiki/Card-Keys)
+for a listing of card keys.
+```
+{
+  "key": "Card Key",
+  "upgradeCount": 0 | 1 | 2 | ...
+}
+```
+
