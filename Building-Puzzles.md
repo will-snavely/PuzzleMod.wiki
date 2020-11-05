@@ -255,4 +255,4 @@ screenshot:
 ```
 
 ## Puzzle File Examples
-See [the test_puzzle directory](https://github.com/will-snavely/PuzzleMod/tree/master/test_puzzles) for various examples of puzzle files.
+See [the test_puzzles directory](https://github.com/will-snavely/PuzzleMod/tree/master/test_puzzles) for various examples of puzzle files.
