@@ -315,4 +315,55 @@
 |Worship|"Worship"|
 |Wreath of Flame|"WreathOfFlame"|
 
+## Colorless Cards
+| Card | Key |
+| ---- | --- |
+|Apotheosis|"Apotheosis"|
+|Apparition|"Ghostly"|
+|Bandage Up|"Bandage Up"|
+|Beta|"Beta"|
+|Bite|"Bite"|
+|Blind|"Blind"|
+|Chrysalis|"Chrysalis"|
+|Dark Shackles|"Dark Shackles"|
+|Deep Breath|"Deep Breath"|
+|Discovery|"Discovery"|
+|Dramatic Entrance|"Dramatic Entrance"|
+|Enlightenment|"Enlightenment"|
+|Expunger|"Expunger"|
+|Finesse|"Finesse"|
+|Flash of Steel|"Flash of Steel"|
+|Forethought|"Forethought"|
+|Good Instincts|"Good Instincts"|
+|Hand of Greed|"HandOfGreed"|
+|Impatience|"Impatience"|
+|Insight|"Insight"|
+|J.A.X.|"J.A.X."|
+|Jack Of All Trades|"Jack Of All Trades"|
+|Madness|"Madness"|
+|Magnetism|"Magnetism"|
+|Master of Strategy|"Master of Strategy"|
+|Mayhem|"Mayhem"|
+|Metamorphosis|"Metamorphosis"|
+|Mind Blast|"Mind Blast"|
+|Miracle|"Miracle"|
+|Omega|"Omega"|
+|Panacea|"Panacea"|
+|Panache|"Panache"|
+|Panic Button|"PanicButton"|
+|Purity|"Purity"|
+|Ritual Dagger|"RitualDagger"|
+|Sadistic Nature|"Sadistic Nature"|
+|Safety|"Safety"|
+|Secret Technique|"Secret Technique"|
+|Secret Weapon|"Secret Weapon"|
+|Shiv|"Shiv"|
+|Smite|"Smite"|
+|Swift Strike|"Swift Strike"|
+|The Bomb|"The Bomb"|
+|Thinking Ahead|"Thinking Ahead"|
+|Through Violence|"ThroughViolence"|
+|Transmutation|"Transmutation"|
+|Trip|"Trip"|
+|Violence|"Violence"|
 
