@@ -7,6 +7,10 @@ There are some limitations to keep in mind:
 - No path branching is currently supported; the dungeon map will consist of all the puzzles in your pack connected in a straight-line path.
 
 ## The Puzzle File Format
+This section describes the contents of the puzzle file in detail.
+Comments are embedded in the JSON files snippets, starting with `--`
+(note that this is not legal JSON syntax, so if you copy and paste
+any examples you will need to remove those comments)
 
 ### Top Level Organization
 ```
@@ -15,16 +19,95 @@ There are some limitations to keep in mind:
   "author": "The author of the pack",
   "version": "A version number, used at your discretion",
   
+  -- The "puzzles" key defines the non-boss rooms in the pack
   "puzzles": [
     <puzzle object 1>,
     <puzzle object 2>,
     ...
   ],
   
-  # One puzzle is designated as the boss puzzle, which means it
-  # shows up in the boss room of the act
+  -- The "boss" key defines the puzzle that shows up in boss room
   "boss": {
        <puzzle object>
+  }
+}
+```
+
+### Puzzle Objects
+Each puzzle object is specified in a JSON structure as follows:
+```
+{
+  -- The puzzle name currently isn't used
+  "name": "Puzzle Name",
+
+  -- The player's max health
+  "maxHp": 20,
+
+  -- The player's current health
+  "curHp": 20,
+
+  -- The size of the initial hand
+  "masterHandSize": 5,
+
+  -- The initial draw pile, in order. This order will be maintained
+  -- when the puzzle is loaded. So the first 'masterHandSize' cards
+  -- you list here will be drawn at the start of combat
+  "startingDrawPile": [
+    <card object 1>,
+    ...
+  ],
+
+  -- The starting hand. Note that the player will still draw cards at the 
+  -- beginning of the first turn, on top of what's specified here (unless 
+  -- masterHandSize is set to 0)
+  "startingHand": [
+    <card object 1>,
+    ...
+  ],
+
+  -- The starting discard pile.
+  "startingDiscardPile": [
+    <card object 1>,
+    ...
+  ],
+
+  -- The starting draw pile. The order in which cards are listed is maintained in game.
+  "startingDrawPile": [
+    <card object 1>,
+    ...
+  ],
+
+  -- The starting exhaust pile.
+  "startingExhaustPile": [
+    <card object 1>,
+    ...
+  ],
+
+  -- The player's relics
+  "relics": [
+    <relic object 1>,
+    ...
+  ],
+
+  -- The player's potions
+  "potions": [
+    <potion object 1>,
+    ...
+  ],
+  
+  -- The number of orb slots the player has
+  "orbSlots": 0,
+  "orbs": [
+    <orb object 1>,
+    ...
+  ]
+   
+  -- A description of the monsters in the room
+  "monsterGroup": {
+     "monsters": [
+         <monster object 1>,
+         ...
+     ]
   }
 }
 ```
