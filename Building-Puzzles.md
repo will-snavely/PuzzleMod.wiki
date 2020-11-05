@@ -9,6 +9,7 @@
     + [Using a Monster Template](#using-a-monster-template)
     + [Without a Template](#without-a-template)
     + [Manual Monster Layout](#manual-monster-layout)
+- [Puzzle File Examples](#puzzle-file-examples)
 
 This mod supports user-defined "puzzle packs." Packs are defined in JSON-formatted files, aka "puzzle files." You can construct your own puzzle pack by making one of these JSON files. The mod loads puzzle files at run time, and builds a custom act based on its contents. A given pack consists of some number of "puzzle rooms", followed by a "puzzle boss." These concepts translate into a Slay the Spire act rather directly: puzzle rooms replace monster/event/treasure rooms, and the puzzle boss replaces the act boss.
 
@@ -252,3 +253,6 @@ screenshot:
    ]
 }
 ```
+
+## Puzzle File Examples
+See [the test_puzzle directory](https://github.com/will-snavely/PuzzleMod/tree/master/test_puzzles) for various examples of puzzle files.
