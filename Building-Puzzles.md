@@ -212,7 +212,7 @@ the player and the right wall.
 
 ![](https://github.com/will-snavely/PuzzleMod/blob/master/wiki_images/relativepoint.png)
 
-Here is what the JSON looks like to produce the layout in that 
+Here is what the JSON looks like to produce the layout in this
 screenshot:
 
 ```
